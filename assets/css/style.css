@@ -11,6 +11,7 @@
       /* Base */
     --color-background: #F3F0E8;
     --color-text: #171712;
+    --color-ink: #171712;
 
     /* Acentos */
     --color-lime: #D6FF38;
@@ -68,6 +69,11 @@ a {
 :focus-visible {
     outline: 3px solid var(--color-violet);
     outline-offset: 4px;
+}
+
+.theme--dark {
+    --color-background: #171712;
+    --color-text: #F3F0E8;
 }
 
 /* ------------------------------------
@@ -171,6 +177,7 @@ p {
     text-transform: uppercase;
     white-space: nowrap;
     transition: transform 0.15s ease, box-shadow 0.8s ease;
+    color: var(--color-ink);
 }
 
 .navbar__items li svg {
@@ -291,6 +298,7 @@ main > section {
     font-weight: 900;
     line-height: 1;
     text-align: center;
+    color: var(--color-ink);
 }
 
 .intro__quote em {
@@ -354,11 +362,14 @@ main > section {
     line-height: 1.7;
 }
 
-
 /* ------------------------------------
     SECTION CONTACT
 -------------------------------------- */
-
+.contact {
+    --section-accent: var(--color-coral);
+    display: flex;
+    flex-direction: column;
+}
 
 /* ----- Footer ----- */
 .footer {
@@ -388,7 +399,7 @@ main > section {
     text-decoration: none;
     cursor: pointer;
     box-shadow: var(--shadow);
-    color: var(--color-text);
+    color: var(--color-ink);
     transition: transform 0.15s ease, box-shadow 0.8s ease;
 }
 
@@ -429,7 +440,7 @@ main > section {
 /* TAMAÑO */
 .kinetic-art {
     width: clamp(10rem, 70vw, 16rem);
-    background: var(--color-text);
+    background: var(--color-ink);
     transform: rotate(5deg);
     transition: transform 0.3s ease;
 }
@@ -530,6 +541,39 @@ main > section {
 .kinetic-art.is-active .kinetic-star {
     filter: hue-rotate(100deg);
     animation-duration: 3s;
+}
+
+/* ----- Switch modo oscuro ----- */
+.theme__switch {
+    position: relative;
+    width: 4rem;
+    height: 2.2rem;
+    background: var(--color-lime);
+    border: var(--border);
+    border-radius: 999px;
+    box-shadow: var(--shadow-small);
+    cursor: pointer;
+}
+
+.theme__switch::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0.2rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-top: -0.75rem;
+    background: var(--color-ink);
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.theme__switch--on {
+    background: var(--color-violet);
+}
+
+.theme__switch--on::before {
+    transform: translateX(1.8rem);
 }
 
 /* ------------------------------------
