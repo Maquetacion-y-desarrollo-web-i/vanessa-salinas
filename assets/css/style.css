@@ -327,6 +327,25 @@ main > section {
     max-width: 12ch;
 }
 
+.about .about__name {
+    display: block;
+    margin-top: 1rem;
+    font-family: var(--font-ui);
+    font-size: 1.2rem;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--color-violet);
+}
+
+.about .about__surname {
+    display: block;
+    font-family: var(--font-ui);
+    font-size: 0.7rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #5C5B53;
+}
+
 /* ------------------------------------
     SECTION FAQ
 -------------------------------------- */
