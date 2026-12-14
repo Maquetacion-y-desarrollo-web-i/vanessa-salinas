@@ -664,6 +664,41 @@ main > section {
     transform: translateX(1.8rem);
 }
 
+/* ----- Tarjetas ----- */
+/* Layout */
+.projects__card {
+    border: var(--border);
+    box-shadow: var(--shadow);
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.projects__card-bar span {
+    place-items: center;
+
+}
+
+.projects__card-body {
+    
+}
+
+.projects__card-bar {
+    
+}
+
+.projects__card-stacks {
+    
+}
+
+.projects__card-actions {
+    
+}
+
+.projects__card-link--primary {
+    
+}
+
 /* ------------------------------------
     MEDIA QUERIES
 -------------------------------------- */
