@@ -667,36 +667,163 @@ main > section {
 /* ----- Tarjetas ----- */
 /* Layout */
 .projects__card {
-    border: var(--border);
-    box-shadow: var(--shadow);
-    padding: 0.5rem;
-    display: flex;
-    flex-direction: column;
-}
-
-.projects__card-bar span {
-    place-items: center;
-
-}
-
-.projects__card-body {
-    
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
 .projects__card-bar {
-    
+    grid-column: 1/-1;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+}
+
+.projects__card-body {
+    grid-column: 1/-1;
+    padding: 0.5rem;
+}
+
+.projects__card-meta {
+    display: flex;
+    justify-content: space-between;
+}
+
+.projects__card-title {
+    display: flex;
+    flex-direction: column;
+    padding-block: 1rem;
 }
 
 .projects__card-stacks {
-    
+    grid-column: 1/-1;
+    display: grid; 
+    grid-template-columns: repeat(3, minmax(0, 1fr));   
 }
 
 .projects__card-actions {
-    
+    grid-column: 1/-1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .projects__card-link--primary {
-    
+    grid-column: 1/-1;
+    display:flex;
+}
+
+.projects__card-link--primary > .projects__card-link-num,
+.projects__card-link--primary > .projects__card-link-open {
+    padding-inline: 0.25rem;
+}
+
+.projects__card-link-text {
+    flex: 1;
+    text-align: left;
+}
+
+.projects__card-actions a {
+    padding-block: 0.5rem;
+    padding-inline: 0.25rem;
+}
+
+/* Tipografias */
+.projects__card-bar,
+.projects__card-meta,
+.projects__card-stacks {
+    font-family: var(--font-ui);
+    font-size: 0.55rem;
+    letter-spacing: 0;
+}
+
+.projects__card-body {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+.projects__card-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 15vw, 10rem);
+    line-height: 0.75;
+    font-weight: 900;
+    letter-spacing: -0.04rem;
+}
+
+.projects__card-actions {
+    font-size: 0.75rem;
+    letter-spacing: -0.04rem;
+    text-align: center;
+}
+
+.projects__card-actions a {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Identidad cromática de proyectos */
+.projects__card--smartroast {
+    --project-accent: var(--color-coral);
+    --project-accent-ink: var(--color-ink);
+}
+
+.projects__card--mlops {
+    --project-accent: var(--color-violet);
+    --project-accent-ink: var(--color-background);
+}
+
+.projects__card--telecom {
+    --project-accent: var(--color-green);
+    --project-accent-ink: var(--color-ink);
+}
+
+.projects__card--techmarket {
+    --project-accent: var(--color-lime);
+    --project-accent-ink: var(--color-ink);
+}
+
+/* Bordes, colores y sombreados */
+.projects__card {
+    color: var(--color-text);
+    background-color: var(--color-background);
+    border: 2px solid var(--color-text);
+    box-shadow: var(--shadow);
+}
+
+.projects__card-body {
+    border-top: 2px solid var(--color-text);
+}
+
+.projects__card-title span:last-child {
+    color: transparent;
+    -webkit-text-stroke: 2px var(--project-accent);
+}
+
+.projects__card-engine {
+    color: var(--project-accent);
+}
+
+.projects__card-stacks {
+    border-block: 2px solid var(--color-text);
+}
+
+.projects__card-stack,
+.projects__card-link--secondary {
+    padding-left: 0.5rem;
+    padding-block: 0.25rem;
+    border-right: 2px solid var(--color-text);
+}
+
+.projects__card-stack:last-child,
+.projects__card-link--secondary:last-child {
+    border-right: none;
+}
+
+.projects__card-link--primary {
+    color: var(--project-accent-ink);
+    background-color: var(--project-accent);
+    border-bottom: 2px solid var(--color-text);
 }
 
 /* ------------------------------------
