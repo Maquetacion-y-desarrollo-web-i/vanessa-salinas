@@ -113,74 +113,289 @@
                 <p class="section-header__description">Estos son algunos proyectos de mi formación. Lo que hice, con qué herramientas y en qué contexto.</p>
             </hgroup>
 
-            <article class="projects__card projects__card--smartroast" aria-labelledby="smartroast-title">
-                <header class="projects__card-bar">
-                    <span class="projects__card-status" aria-hidden="true">SYS_OK // TPI_UNRT_EQ6.EXE</span>
-                    <span class="projects__card-edition" aria-hidden="true">[2026-Y2K EDITION]</span>
-                </header>
+            <div class="projects__grid">
+                <article class="projects__card projects__card--smartroast" aria-labelledby="smartroast-title">
+                    <header class="projects__card-bar">
+                        <span class="projects__card-status" aria-hidden="true">SYS_OK // TPI_UNRT_EQ6.EXE</span>
+                        <span class="projects__card-edition" aria-hidden="true">[2026-Y2K EDITION]</span>
+                    </header>
 
-                <div class="projects__card-body">
-                    <div class="projects__card-meta">
-                        <p class="projects__card-index">INDEX: 001 / SPECIALTY_COFFEE</p>
-                        <p class="projects__card-engine">ENGINE: PYTHON</p>
+                    <div class="projects__card-body">
+                        <div class="projects__card-meta">
+                            <p class="projects__card-index">INDEX: 001 / SPECIALTY_COFFEE</p>
+                            <p class="projects__card-engine">ENGINE: PYTHON</p>
+                        </div>
+
+                        <h3 id="smartroast-title" class="projects__card-title">
+                            <span class="projects__card-line--primary">SMART</span>
+                            <span class="projects__card-line--secondary">ROAST</span>
+                        </h3>
+
+                        <figure class="projects__card-media">
+                            <img
+                                class="projects__card-img"
+                                src="./assets/img/portada_cafe.jpg"
+                                alt="Captura ilustrativa del proyecto SmartRoast, web y recomendador de café."
+                                width="800"
+                                height="450"
+                                loading="lazy"
+                            />
+                        </figure>
+
+                        <p class="projects__card-summary">
+                            Plataforma web de café de especialidad acoplada a un motor recomendador modular en Python y Streamlit. Diseñada iterativamente con Scrum.
+                        </p>
                     </div>
 
-                    <h3 id="smartroast-title" class="projects__card-title">
-                        <span class="projects__card-line--primary">SMART</span>
-                        <span class="projects__card-line--secondary">ROAST</span>
-                    </h3>
+                    <dl class="projects__card-stacks" aria-label="Ficha técnica de SmartRoast">
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">FRONTEND</dt>
+                            <dd class="projects__card-stack--value">HTML5 + CSS3</dd>
+                        </div>
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">AI ENGINE</dt>
+                            <dd class="projects__card-stack--value">PYTHON/STREAMLIT</dd>
+                        </div>
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">WORKFLOW</dt>
+                            <dd class="projects__card-stack--value">SCRUM AGILE</dd>
+                        </div>
+                    </dl>
 
-                    <figure class="projects__card-media">
-                        <img
-                            class="projects__card-img"
-                            src="./assets/img/portada_cafe.jpg"
-                            alt="Captura ilustrativa del proyecto SmartRoast, web y recomendador de café."
-                            width="800"
-                            height="450"
-                            loading="lazy"
-                        />
-                    </figure>
+                    <nav class="projects__card-actions" aria-label="Enlaces del proyecto SmartRoast">
+                        <a class="projects__card-link--primary" href="https://prisci567.github.io/TPI_UNRT-EQUIPO-6-DESARROLLO-WEB/" target="_blank" rel="noopener noreferrer">
+                            <span class="projects__card-link-num" aria-hidden="true">01.</span>
+                            <span class="projects__card-link-text">VER SITIO WEB</span>
+                            <span class="projects__card-link-open" aria-hidden="true">[ABRIR ↗]</span>
+                        </a>
 
-                    <p class="projects__card-summary">
-                        Plataforma web de café de especialidad acoplada a un motor recomendador modular en Python y Streamlit. Diseñada iterativamente con Scrum.
-                    </p>
-                </div>
+                        <a class="projects__card-link--secondary" href="https://recomendador-app.streamlit.app/" target="_blank" rel="noopener noreferrer" >
+                            <span class="projects__card-link-num" aria-hidden="true">02.</span>
+                            <span class="projects__card-link-text">APP Recomendador</span>
+                            <span class="projects__card-link-open" aria-hidden="true">→</span>
+                        </a>
 
-                <dl class="projects__card-stacks" aria-label="Ficha técnica de SmartRoast">
-                    <div class="projects__card-stack">
-                        <dt class="projects__card-stack--label">FRONTEND</dt>
-                        <dd class="projects__card-stack--value">HTML5 + CSS3</dd>
+                        <a class="projects__card-link--secondary" href="https://github.com/prisci567/TPI_UNRT-EQUIPO-6-DESARROLLO-WEB.git" target="_blank" rel="noopener noreferrer">
+                            <span class="projects__card-link-num" aria-hidden="true">03.</span>
+                            <span class="projects__card-link-text">Repositorio GIT</span>
+                            <span class="projects__card-link-open" aria-hidden="true">&lt;/&gt;</span>
+                        </a>
+                    </nav>
+                </article>
+                
+                <article class="projects__card projects__card--mlops" aria-labelledby="mlops-title">
+                    <header class="projects__card-bar">
+                        <span class="projects__card-status" aria-hidden="true">SYS_OK // HENRY_MLOPS.EXE</span>
+                        <span class="projects__card-edition" aria-hidden="true">[ML_PIPELINE EDITION]</span>
+                    </header>
+
+                    <div class="projects__card-body">
+                        <div class="projects__card-meta">
+                            <p class="projects__card-index">INDEX: 002 / MACHINE_LEARNING</p>
+                            <p class="projects__card-engine">ENGINE: PYTHON</p>
+                        </div>
+
+                        <h3 id="mlops-title" class="projects__card-title">
+                            <span class="projects__card-line--primary">HENRY</span>
+                            <span class="projects__card-line--secondary">MLOPS</span>
+                        </h3>
+
+                        <figure class="projects__card-media">
+                            <img
+                                class="projects__card-img"
+                                src="./assets/img/img-mlops.png"
+                                alt="Captura del proyecto HenryPI MLOps."
+                                width="800"
+                                height="450"
+                                loading="lazy"
+                            />
+                        </figure>
+
+                        <p class="projects__card-summary">
+                            Proyecto de Machine Learning y MLOps orientado a implementar
+                            y desplegar una solución accesible mediante una API.
+                            Incluye documentación técnica y una demostración del funcionamiento.
+                        </p>
                     </div>
-                    <div class="projects__card-stack">
-                        <dt class="projects__card-stack--label">AI ENGINE</dt>
-                        <dd class="projects__card-stack--value">PYTHON/STREAMLIT</dd>
+
+                    <dl class="projects__card-stacks" aria-label="Ficha técnica de HenryPI MLOps">
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">LANGUAGE</dt>
+                            <dd class="projects__card-stack--value">PYTHON</dd>
+                        </div>
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">API</dt>
+                            <dd class="projects__card-stack--value">FASTAPI</dd>
+                        </div>
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">DEPLOY</dt>
+                            <dd class="projects__card-stack--value">RENDER</dd>
+                        </div>
+                    </dl>
+
+                    <nav class="projects__card-actions" aria-label="Enlaces del proyecto HenryPI MLOps">
+                        <a class="projects__card-link--primary"
+                        href="https://youtu.be/gYk_VJU9qBc"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            <span class="projects__card-link-num" aria-hidden="true">01.</span>
+                            <span class="projects__card-link-text">VER DEMOSTRACIÓN</span>
+                            <span class="projects__card-link-open" aria-hidden="true">[PLAY ↗]</span>
+                        </a>
+
+                        <a class="projects__card-link--secondary"
+                        href="https://vanessasalinas-henrypi-mlops-pt09.onrender.com/docs"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            <span class="projects__card-link-num" aria-hidden="true">02.</span>
+                            <span class="projects__card-link-text">API Docs</span>
+                            <span class="projects__card-link-open" aria-hidden="true">→</span>
+                        </a>
+
+                        <a class="projects__card-link--secondary"
+                        href="https://github.com/vanesalinas/HenryPI_MLOps_PT09.git"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            <span class="projects__card-link-num" aria-hidden="true">03.</span>
+                            <span class="projects__card-link-text">Repositorio GIT</span>
+                            <span class="projects__card-link-open" aria-hidden="true">&lt;/&gt;</span>
+                        </a>
+                    </nav>
+                </article>                
+                
+                <article class="projects__card projects__card--telecom" aria-labelledby="telecom-title">
+                    <header class="projects__card-bar">
+                        <span class="projects__card-status" aria-hidden="true">SYS_OK // PIDA_TELECOM.EXE</span>
+                        <span class="projects__card-edition" aria-hidden="true">[DATA_ANALYSIS EDITION]</span>
+                    </header>
+
+                    <div class="projects__card-body">
+                        <div class="projects__card-meta">
+                            <p class="projects__card-index">INDEX: 003 / DATA_ANALYTICS</p>
+                            <p class="projects__card-engine">ENGINE: PYTHON</p>
+                        </div>
+
+                        <h3 id="telecom-title" class="projects__card-title">
+                            <span class="projects__card-line--primary">TELECOM</span>
+                            <span class="projects__card-line--secondary">DATA</span>
+                        </h3>
+
+                        <figure class="projects__card-media">
+                            <img
+                                class="projects__card-img"
+                                src="./assets/img/img-telecom.png"
+                                alt="Captura del dashboard del proyecto de análisis de datos de telecomunicaciones."
+                                width="800"
+                                height="450"
+                                loading="lazy"
+                            />
+                        </figure>
+
+                        <p class="projects__card-summary">
+                            Proyecto de análisis de datos del sector de telecomunicaciones.
+                            Incluye exploración y procesamiento de datos, análisis de indicadores
+                            y visualización de resultados mediante un dashboard interactivo.
+                        </p>
                     </div>
-                    <div class="projects__card-stack">
-                        <dt class="projects__card-stack--label">WORKFLOW</dt>
-                        <dd class="projects__card-stack--value">SCRUM AGILE</dd>
+
+                    <dl class="projects__card-stacks" aria-label="Ficha técnica de Telecomunicaciones">
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">LANGUAGE</dt>
+                            <dd class="projects__card-stack--value">PYTHON</dd>
+                        </div>
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">ANALYSIS</dt>
+                            <dd class="projects__card-stack--value">PANDAS</dd>
+                        </div>
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">DASHBOARD</dt>
+                            <dd class="projects__card-stack--value">STREAMLIT</dd>
+                        </div>
+                    </dl>
+
+                    <nav class="projects__card-actions" aria-label="Enlaces del proyecto de Telecomunicaciones">
+                        <a class="projects__card-link--primary"
+                        href="https://henry-pi-da-vanesalinas.streamlit.app/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            <span class="projects__card-link-num" aria-hidden="true">01.</span>
+                            <span class="projects__card-link-text">VER DASHBOARD</span>
+                            <span class="projects__card-link-open" aria-hidden="true">[ABRIR ↗]</span>
+                        </a>
+
+                        <a class="projects__card-link--secondary"
+                        href="https://github.com/vanesalinas/HENRY_PIDA_Telecomunicaciones.git"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            <span class="projects__card-link-num" aria-hidden="true">02.</span>
+                            <span class="projects__card-link-text">Repositorio GIT</span>
+                            <span class="projects__card-link-open" aria-hidden="true">&lt;/&gt;</span>
+                        </a>
+                    </nav>
+                </article>
+
+                <article class="projects__card projects__card--techmarket" aria-labelledby="techmarket-title">
+                    <header class="projects__card-bar">
+                        <span class="projects__card-status" aria-hidden="true">SYS_OK // TECHMARKET.EXE</span>
+                        <span class="projects__card-edition" aria-hidden="true">[E_COMMERCE EDITION]</span>
+                    </header>
+
+                    <div class="projects__card-body">
+                        <div class="projects__card-meta">
+                            <p class="projects__card-index">INDEX: 004 / E_COMMERCE</p>
+                            <p class="projects__card-engine">DOMAIN: TECHNOLOGY</p>
+                        </div>
+
+                        <h3 id="techmarket-title" class="projects__card-title">
+                            <span class="projects__card-line--primary">TECH</span>
+                            <span class="projects__card-line--secondary">MARKET</span>
+                        </h3>
+
+                        <figure class="projects__card-media">
+                            <img
+                                class="projects__card-img"
+                                src="./assets/img/portada_techmarket.jpg"
+                                alt="Captura de la tienda online TechMarket, proyecto de comercio electrónico de tecnología."
+                                width="800"
+                                height="450"
+                                loading="lazy"
+                            />
+                        </figure>
+
+                        <p class="projects__card-summary">
+                            Proyecto de desarrollo de una tienda online especializada
+                            en productos tecnológicos. Una propuesta de comercio electrónico
+                            que permite explorar y presentar un catálogo de productos.
+                        </p>
                     </div>
-                </dl>
 
-                <nav class="projects__card-actions" aria-label="Enlaces del proyecto SmartRoast">
-                    <a class="projects__card-link--primary" href="https://prisci567.github.io/TPI_UNRT-EQUIPO-6-DESARROLLO-WEB/" target="_blank" rel="noopener noreferrer">
-                        <span class="projects__card-link-num" aria-hidden="true">01.</span>
-                        <span class="projects__card-link-text">VER SITIO WEB</span>
-                        <span class="projects__card-link-open" aria-hidden="true">[ABRIR ↗]</span>
-                    </a>
+                    <dl class="projects__card-stacks" aria-label="Características de TechMarket">
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">PROJECT</dt>
+                            <dd class="projects__card-stack--value">E-COMMERCE</dd>
+                        </div>
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">DOMAIN</dt>
+                            <dd class="projects__card-stack--value">TECHNOLOGY</dd>
+                        </div>
+                        <div class="projects__card-stack">
+                            <dt class="projects__card-stack--label">FORMAT</dt>
+                            <dd class="projects__card-stack--value">WEB APP</dd>
+                        </div>
+                    </dl>
 
-                    <a class="projects__card-link--secondary" href="https://recomendador-app.streamlit.app/" target="_blank" rel="noopener noreferrer" >
-                        <span class="projects__card-link-num" aria-hidden="true">02.</span>
-                        <span class="projects__card-link-text">APP Recomendador</span>
-                        <span class="projects__card-link-open" aria-hidden="true">→</span>
-                    </a>
-
-                    <a class="projects__card-link--secondary" href="https://github.com/prisci567/TPI_UNRT-EQUIPO-6-DESARROLLO-WEB.git" target="_blank" rel="noopener noreferrer">
-                        <span class="projects__card-link-num" aria-hidden="true">03.</span>
-                        <span class="projects__card-link-text">Repositorio GIT</span>
-                        <span class="projects__card-link-open" aria-hidden="true">&lt;/&gt;</span>
-                    </a>
-                </nav>
-            </article>
+                    <nav class="projects__card-actions" aria-label="Enlaces del proyecto TechMarket">
+                        <a class="projects__card-link--primary"
+                        href="https://github.com/prisci567/prisci567-Proyecto-3-E-Commerce-de-Tecnolog-a-TechMarket-.git"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            <span class="projects__card-link-num" aria-hidden="true">01.</span>
+                            <span class="projects__card-link-text">VER REPOSITORIO</span>
+                            <span class="projects__card-link-open" aria-hidden="true">&lt;/&gt;</span>
+                        </a>
+                    </nav>
+                </article>
+            </div>
         </section>
 
         <section class="about" id="about">

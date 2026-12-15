@@ -323,6 +323,12 @@ main > section {
     color: var(--color-coral);
 }
 
+.projects__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
 /* ------------------------------------
     SECTION ABOUT
 -------------------------------------- */
@@ -753,7 +759,6 @@ main > section {
 .projects__card-actions {
     font-size: 0.75rem;
     letter-spacing: -0.04rem;
-    text-align: center;
 }
 
 .projects__card-actions a {
