@@ -1166,7 +1166,7 @@ main > section {
     .hero__title {
         grid-area: title;
         align-self: end;
-        font-size: clamp(3rem, 7vw, 7rem);
+        font-size: clamp(3rem, 6vw, 7rem);
     }
 
     .hero__title--transform {
